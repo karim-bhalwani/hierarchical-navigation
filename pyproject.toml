@@ -1,0 +1,24 @@
+[project]
+name = "hierarchical-navigation"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "httpx==0.28.1",
+    "langsmith==0.4.43",
+    "markitdown>=0.0.2",
+    "nltk>=3.9.2",
+    "openai==2.8.1",
+    "parameterized>=0.9.0",
+    "pdfminer-six>=20221105",
+    "pydantic==2.12.4",
+    "pydantic-settings==2.12.0",
+    "pymupdf==1.26.6",
+    "pytest>=9.0.2",
+    "python-dotenv==1.2.1",
+    "pyyaml>=6.0.3",
+    "streamlit==1.32.0",
+    "tiktoken>=0.12.0",
+    "types-pyyaml>=6.0.12",
+]
